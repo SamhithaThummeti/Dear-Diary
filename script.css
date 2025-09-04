@@ -1,0 +1,18 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+  background: rgba(204, 211, 172, 0.181);
+
+}
+
+.login{
+  box-shadow: 0px 0px 4px rgba(64, 5, 244, 0.5);
+}
+
+
+.navi{
+  border: 2px solid white;
+  height:auto;
+  width: 100%;
+  background: #0d6efd;
+}
+
